@@ -7,6 +7,8 @@ FaceLock uses your Mac's camera and a real face-recognition model to check that 
 
 ## Install (one line)
 
+▶️ **[Watch the 47-second install video](docs/FaceLock-Install.mp4)**
+
 Open **Terminal** (press Command + Space, type `Terminal`, press Enter), paste this, and press Enter:
 
 ```bash
